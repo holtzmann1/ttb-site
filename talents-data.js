@@ -16,14 +16,14 @@ const GENERAL_TALENTS = [
   {
     "name": "Back to the Wall",
     "desc": "When this character is within 1 yard of a wall or other solid object at least as tall as she is, she gains +1 Defense.",
-    "req": "Aspect: Tenacity -1 or lower",
+    "req": "Aspect: Tenacity 2 or higher",
     "book": "Second Edition Core",
     "notes": ""
   },
   {
     "name": "Better Part of Valor",
     "desc": "This character’s Charge Aspect becomes “—” (rendering her unable to take the Charge Action), but she gains a +2 to her Walk Aspect.",
-    "req": "None",
+    "req": "Tenacity -1 or lower",
     "book": "Second Edition Core",
     "notes": ""
   },
@@ -218,7 +218,7 @@ const GENERAL_TALENTS = [
   },
   {
     "name": "Shot Studies",
-    "desc": "If this character has the Focused Condition and is firing a shotgun loaded with slug ammunition, she multiplies the range of the shotgun by +10.",
+    "desc": "If this character has the Focused Condition and is firing a shotgun loaded with slug ammunition, she multiplies the range of the shotgun by x10.",
     "req": "Skill: Shotgun 3 or higher",
     "book": "Second Edition Core",
     "notes": ""
