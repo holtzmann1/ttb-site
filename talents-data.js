@@ -23,7 +23,7 @@ const GENERAL_TALENTS = [
   {
     "name": "Better Part of Valor",
     "desc": "This character’s Charge Aspect becomes “—” (rendering her unable to take the Charge Action), but she gains a +2 to her Walk Aspect.",
-    "req": "Tenacity -1 or lower",
+    "req": "Aspect: Tenacity -1 or lower",
     "book": "Second Edition Core",
     "notes": ""
   },
@@ -330,7 +330,7 @@ const GENERAL_TALENTS = [
   },
   {
     "name": "Wall of Muscle",
-    "desc": "Increase this character’s Height to 3. In addition, increase the range of all y weapons wielded by this character by 1 yard, to a maximum of 3 yards.\n\nIf this Talent is taken after character creation, the character must have some sort of justification for this sudden growth spurt.",
+    "desc": "Increase this character’s Height to 3. In addition, increase the range of all melee weapons wielded by this character by 1 yard, to a maximum of 3 yards.\n\nIf this Talent is taken after character creation, the character must have some sort of justification for this sudden growth spurt.",
     "req": "Aspect: Resilience 1 or higher",
     "book": "Second Edition Core",
     "notes": ""
