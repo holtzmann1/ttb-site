@@ -218,7 +218,7 @@ const GENERAL_TALENTS = [
   },
   {
     "name": "Shot Studies",
-    "desc": "If this character has the Focused Condition and is firing a shotgun loaded with slug ammunition, she multiplies the range of the shotgun by x10.",
+    "desc": "If this character has the Focused Condition and is firing a shotgun loaded with slug ammunition, she multiplies the range of the shotgun by +10.",
     "req": "Skill: Shotgun 3 or higher",
     "book": "Second Edition Core",
     "notes": ""
@@ -239,8 +239,8 @@ const GENERAL_TALENTS = [
   },
   {
     "name": "Specialized Skill",
-    "desc": "Choose a Skill and a suit. Add the chosen suit to the chosen Skill’s value.\n\nA character may take this Talent multiple times, but each time, a different Skill must be chosen.",
-    "req": "Destiny: 2+",
+    "desc": "Choose a Skill. If this character has a + on a duel involving the chosen Skill, she may add any one suit to her final duel total.\n\nA character may take this Talent multiple times, but each time, a different Skill must be chosen.",
+    "req": "Destiny: 1+",
     "book": "Second Edition Core",
     "notes": ""
   },
